@@ -1,0 +1,48 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "songcode-generator": {
+      "type": "streamable-http",
+      "url": "https://studio.songco.de/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://studio.songco.de/oauth/authorize",
+            "tokenUrl": "https://studio.songco.de/oauth/token",
+            "registrationUrl": "https://studio.songco.de/oauth/register",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "songs:read",
+              "songs:write",
+              "compose"
+            ]
+          }
+        }
+      }
+    },
+    "songcode-studio-helper": {
+      "type": "streamable-http",
+      "url": "https://studio.songco.de/mcp/helper",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://studio.songco.de/oauth/authorize",
+            "tokenUrl": "https://studio.songco.de/oauth/token",
+            "registrationUrl": "https://studio.songco.de/oauth/register",
+            "client": {
+              "mode": "dcr"
+            },
+            "baseScopes": [
+              "songs:read",
+              "songs:write"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

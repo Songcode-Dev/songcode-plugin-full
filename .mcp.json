@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "songcode-generator": {
+      "type": "http",
+      "url": "https://studio.songco.de/mcp"
+    },
+    "songcode-studio-helper": {
+      "type": "http",
+      "url": "https://studio.songco.de/mcp/helper"
+    }
+  }
+}
